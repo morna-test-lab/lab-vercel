@@ -1,0 +1,1 @@
+{ "buildCommand": "echo lab failing build on purpose && exit 1" }
